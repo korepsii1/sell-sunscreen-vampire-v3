@@ -1,0 +1,3 @@
+# Notes
+
+This entry was chosen because it takes a fresh angle: a "tan line" built over three centuries of missed summers, paired with the blunt payoff of SPF 50 — "collect the sunlight, skip the cremation". It avoids the tired coffin, mirror, and garlic cliches, keeps both the vampire and the sunscreen unmistakable, and sells the product with a direct benefit — daylight itself — instead of a joke about the vampire. In advisor ranking it finished #1 with Cloudflare, #1 in the reasoning of the judge model glm-5.3-flash, and #1 in OpenRouter reasoning (Groq ranked it #4; Cohere was the outlier at #11).
