@@ -6,6 +6,10 @@
 
 One line that sells sunscreen to a vampire: three centuries of missed summers, one tube of SPF 50.
 
+## Why this line
+
+A tan line is the one souvenir a vampire can never have: three hundred years of avoiding the sun means three hundred summers skipped, not lived. The line sells the product by naming what the buyer lost — the sunlight itself — and then offering it back in a tube, with the joke landing on the contrast between "collect the sunlight" (a souvenir, a pleasure) and "skip the cremation" (the stakes, literally). It is a fresh angle: v1 sold the sunrise, v2 sold the soccer sideline, and this one sells the tan line — the visible proof of summers the vampire never got.
+
 ## Run it
 
 ```sh
